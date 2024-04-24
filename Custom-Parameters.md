@@ -47,8 +47,21 @@ Use these positions to configure knees, ankles, heels, and feet.
 
 ### Hips
 
-Use these position for configure Hips
+Use these positions to configure Right Hip
 
-| X minimum | X maximum | Y minimum | Y maximum |
+| Right Hip X minimum | Right Hip X maximum | Right Hip Y minimum | Right Hip Y maximum |
 | ------ | ------ | ------ | ------ |
+| ![right hip X minimum](https://github.com/jellydreams/VTS-Fullbody-Tracking/assets/151779294/78c46de2-c93e-41e1-9f1a-143796e51267) | ![right hip X maximum](https://github.com/jellydreams/VTS-Fullbody-Tracking/assets/151779294/eabb3205-56b8-4ae6-bc0e-5141228fe445) | ![right hip y minimum](https://github.com/jellydreams/VTS-Fullbody-Tracking/assets/151779294/022179c8-0933-4466-9edf-41abddbf64d3) | ![right hip y maximum](https://github.com/jellydreams/VTS-Fullbody-Tracking/assets/151779294/971fdf18-2be6-40c1-8121-390c77825f10)
+
+
+Use these positions to configure Left Hip
+
+
+| Left Hip X minimum | Left Hip X maximum | Left Hip Y minimum | Left Hip Y maximum |
+| ------ | ------ | ------ | ------ |
+| | | ![left hip X minimum](https://github.com/jellydreams/VTS-Fullbody-Tracking/assets/151779294/4526ee3a-601b-4e5b-a2a8-a9b61eff45f7) | ![left hip X maximum](https://github.com/jellydreams/VTS-Fullbody-Tracking/assets/151779294/6a2ad8ab-dd50-45db-972c-e08cc1567c42) |
+
+
+
+
 
