@@ -1,0 +1,54 @@
+## Vtube Studio Parameters
+
+![](https://github.com/jellydreams/VTS-Fullbody-Tracking/blob/master/readme_img/list_bodyparts.png)
+
+The VTS Fullbody Tracking plugin allows you to control 25 body parts.
+
+This plugin will create 100 new parameters in Vtube Studio, for each body part a parameter `_X`, `_Y`, `_Z` and `_VISIBILITY` will be available.
+
+- **X**: Controls the left-to-right position.
+- **Y**: Controls the top-to-bottom position.
+- **Z**: Controls the backward-to-forward position.
+- **VISIBILITY**: Controls the visibility, from visible to hidden.
+
+|               | Vtube Studio Parameters |
+|---------------|-------------------------|
+| **Shoulders** | `LEFT_SHOULDER_X` `LEFT_SHOULDER_Y` `LEFT_SHOULDER_Z` `LEFT_SHOULDER_VISIBILITY` `RIGHT_SHOULDER_X` `RIGHT_SHOULDER_Y` `RIGHT_SHOULDER_Z` `RIGHT_SHOULDER_VISIBILITY` |
+| **Elbows**    | `LEFT_ELBOW_X` `LEFT_ELBOW_Y` `LEFT_ELBOW_Z` `LEFT_ELBOW_VISIBILITY` `RIGHT_ELBOW_X` `RIGHT_ELBOW_Y` `RIGHT_ELBOW_Z` `RIGHT_ELBOW_VISIBILITY` |
+| **Wrists**  | `LEFT_WRIST_X` `LEFT_WRIST_Y` `LEFT_WRIST_Z` `LEFT_WRIST_VISIBILITY` `RIGHT_WRIST_X` `RIGHT_WRIST_Y` `RIGHT_WRIST_Z` `RIGHT_WRIST_VISIBILITY` |
+| **Pinkys**    | `LEFT_PINKY_X` `LEFT_PINKY_Y` `LEFT_PINKY_Z` `LEFT_PINKY_VISIBILITY` `RIGHT_PINKY_X` `RIGHT_PINKY_Y` `RIGHT_PINKY_Z` `RIGHT_PINKY_VISIBILITY`  |
+| **Indexs**    | `LEFT_INDEX_X` `LEFT_INDEX_Y` `LEFT_INDEX_Z` `LEFT_INDEX_VISIBILITY` `RIGHT_INDEX_X` `RIGHT_INDEX_Y` `RIGHT_INDEX_Z` `RIGHT_INDEX_VISIBILITY` |
+| **Thumbs**    | `LEFT_THUMB_X` `LEFT_THUMB_Y` `LEFT_THUMB_Z` `LEFT_THUMB_VISIBILITY` `RIGHT_THUMB_X` `RIGHT_THUMB_Y` `RIGHT_THUMB_Z` `RIGHT_THUMB_VISIBILITY` |
+| **Hips**  | `LEFT_HIP_X` `LEFT_HIP_Y` `LEFT_HIP_Z` `LEFT_HIP_VISIBILITY` `RIGHT_HIP_X` `RIGHT_HIP_Y` `RIGHT_HIP_Z` `RIGHT_HIP_VISIBILITY` |
+| **Knees**     | `LEFT_KNEE_X` `LEFT_KNEE_Y` `LEFT_KNEE_Z` `LEFT_KNEE_VISIBILITY` `RIGHT_KNEE_X` `RIGHT_KNEE_Y` `RIGHT_KNEE_Z` `RIGHT_KNEE_VISIBILITY`   |
+| **Ankles**    | `LEFT_ANKLE_X` `LEFT_ANKLE_Y` `LEFT_ANKLE_Z` `LEFT_ANKLE_VISIBILITY` `RIGHT_ANKLE_X` `RIGHT_ANKLE_Y` `RIGHT_ANKLE_Z` `RIGHT_ANKLE_VISIBILITY` |
+| **Heels** | `LEFT_HEEL_X` `LEFT_HEEL_Y` `LEFT_HEEL_Z` `LEFT_HEEL_VISIBILITY` `RIGHT_HEEL_X` `RIGHT_HEEL_Y` `RIGHT_HEEL_Z` `RIGHT_HEEL_VISIBILITY`|
+| **Feet** | `LEFT_FOOT_INDEX_X` `LEFT_FOOT_INDEX_Y` `LEFT_FOOT_INDEX_Z` `LEFT_FOOT_INDEX_VISIBILITY` `RIGHT_FOOT_INDEX_X` `RIGHT_FOOT_INDEX_Y` `RIGHT_FOOT_INDEX_Z` `RIGHT_FOOT_INDEX_VISIBILITY` |
+| **Nose** | `NOSE_X` `NOSE_Y` `NOSE_Z` `NOSE_VISIBILITY` 
+| **Ears** | `LEFT_EAR_X` `LEFT_EAR_Y` `LEFT_EAR_Z` `LEFT_EAR_VISIBILITY` `RIGHT_EAR_X` `RIGHT_EAR_Y` `RIGHT_EAR_Z` `RIGHT_EAR_VISIBILITY`|
+
+## Configuration Positions
+
+### Arms
+
+Use these positions to configure elbows, wrists, pinkies, index fingers, and thumbs.
+
+| X minimum | X maximum | Y minimum | Y maximum |
+| ------ | ------ | ------ | ------ |
+| ![Left Arm X minimum](https://github.com/jellydreams/VTS-Fullbody-Tracking/assets/151779294/9f29a8d7-64ea-4044-b0fd-7b85a1e681a0) | ![Left Arm X maximum](https://github.com/jellydreams/VTS-Fullbody-Tracking/assets/151779294/4bb40c5a-ab76-4f80-af68-7315d572c062) | ![Left Arm Y minimum](https://github.com/jellydreams/VTS-Fullbody-Tracking/assets/151779294/cfcd6510-7534-4371-8320-7a996579b9c3) | ![Left Arm X maximum](https://github.com/jellydreams/VTS-Fullbody-Tracking/assets/151779294/2b65c6ff-188f-486b-b92d-9add5bff2804)
+
+### Legs
+
+Use these positions to configure knees, ankles, heels, and feet.
+
+| X minimum | X maximum | Y minimum | Y maximum |
+| ------ | ------ | ------ | ------ |
+| ![left Leg X minimum](https://github.com/jellydreams/VTS-Fullbody-Tracking/assets/151779294/10e98b43-facd-4326-b1eb-77458371ce63) | ![left Leg X maximmum](https://github.com/jellydreams/VTS-Fullbody-Tracking/assets/151779294/bfaccd03-56d7-4684-9e79-a640724d26a0) | ![left Leg Y minimum](https://github.com/jellydreams/VTS-Fullbody-Tracking/assets/151779294/beb58468-4e89-4790-8b13-207abbb8f175) | ![left Leg Y maximum](https://github.com/jellydreams/VTS-Fullbody-Tracking/assets/151779294/a9288b32-1a40-4226-8438-a968e84876c8)
+
+### Hips
+
+Use these position for configure Hips
+
+| X minimum | X maximum | Y minimum | Y maximum |
+| ------ | ------ | ------ | ------ |
+
