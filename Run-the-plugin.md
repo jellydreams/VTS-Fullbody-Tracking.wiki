@@ -1,6 +1,7 @@
 ## Requirements
 - OS: Window
 - Software: VTube Studio
+- Device: Camera
 
 ## Run the plugin
 
