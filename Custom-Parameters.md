@@ -1,22 +1,17 @@
-## Vtube Studio Parameters
-
-![](https://github.com/jellydreams/VTS-Fullbody-Tracking/blob/master/readme_img/list_bodyparts.png)
+## List of Parameters
 
 The VTS Fullbody Tracking plugin allows you to control 25 body parts.
 
-This plugin will create 100 new parameters in Vtube Studio, for each body part a parameter `_X`, `_Y`, `_Z` and `_VISIBILITY` will be available.
+![](https://github.com/jellydreams/VTS-Fullbody-Tracking/blob/master/readme_img/list_bodyparts.png)
 
-- **X**: Controls the left-to-right position.
-- **Y**: Controls the top-to-bottom position.
-- **Z**: Controls the backward-to-forward position.
-- **VISIBILITY**: Controls the visibility, from visible to hidden.
+This plugin will create 100 new parameters in Vtube Studio, for each body part a parameter `_X`, `_Y`, `_Z` and `_VISIBILITY` will be available.
 
 |               | Vtube Studio Parameters |
 |---------------|-------------------------|
 | **Shoulders** | `LEFT_SHOULDER_X` `LEFT_SHOULDER_Y` `LEFT_SHOULDER_Z` `LEFT_SHOULDER_VISIBILITY` `RIGHT_SHOULDER_X` `RIGHT_SHOULDER_Y` `RIGHT_SHOULDER_Z` `RIGHT_SHOULDER_VISIBILITY` |
 | **Elbows**    | `LEFT_ELBOW_X` `LEFT_ELBOW_Y` `LEFT_ELBOW_Z` `LEFT_ELBOW_VISIBILITY` `RIGHT_ELBOW_X` `RIGHT_ELBOW_Y` `RIGHT_ELBOW_Z` `RIGHT_ELBOW_VISIBILITY` |
 | **Wrists**  | `LEFT_WRIST_X` `LEFT_WRIST_Y` `LEFT_WRIST_Z` `LEFT_WRIST_VISIBILITY` `RIGHT_WRIST_X` `RIGHT_WRIST_Y` `RIGHT_WRIST_Z` `RIGHT_WRIST_VISIBILITY` |
-| **Pinkys**    | `LEFT_PINKY_X` `LEFT_PINKY_Y` `LEFT_PINKY_Z` `LEFT_PINKY_VISIBILITY` `RIGHT_PINKY_X` `RIGHT_PINKY_Y` `RIGHT_PINKY_Z` `RIGHT_PINKY_VISIBILITY`  |
+| **Pinkies**    | `LEFT_PINKY_X` `LEFT_PINKY_Y` `LEFT_PINKY_Z` `LEFT_PINKY_VISIBILITY` `RIGHT_PINKY_X` `RIGHT_PINKY_Y` `RIGHT_PINKY_Z` `RIGHT_PINKY_VISIBILITY`  |
 | **Indexs**    | `LEFT_INDEX_X` `LEFT_INDEX_Y` `LEFT_INDEX_Z` `LEFT_INDEX_VISIBILITY` `RIGHT_INDEX_X` `RIGHT_INDEX_Y` `RIGHT_INDEX_Z` `RIGHT_INDEX_VISIBILITY` |
 | **Thumbs**    | `LEFT_THUMB_X` `LEFT_THUMB_Y` `LEFT_THUMB_Z` `LEFT_THUMB_VISIBILITY` `RIGHT_THUMB_X` `RIGHT_THUMB_Y` `RIGHT_THUMB_Z` `RIGHT_THUMB_VISIBILITY` |
 | **Hips**  | `LEFT_HIP_X` `LEFT_HIP_Y` `LEFT_HIP_Z` `LEFT_HIP_VISIBILITY` `RIGHT_HIP_X` `RIGHT_HIP_Y` `RIGHT_HIP_Z` `RIGHT_HIP_VISIBILITY` |
@@ -26,6 +21,36 @@ This plugin will create 100 new parameters in Vtube Studio, for each body part a
 | **Feet** | `LEFT_FOOT_INDEX_X` `LEFT_FOOT_INDEX_Y` `LEFT_FOOT_INDEX_Z` `LEFT_FOOT_INDEX_VISIBILITY` `RIGHT_FOOT_INDEX_X` `RIGHT_FOOT_INDEX_Y` `RIGHT_FOOT_INDEX_Z` `RIGHT_FOOT_INDEX_VISIBILITY` |
 | **Nose** | `NOSE_X` `NOSE_Y` `NOSE_Z` `NOSE_VISIBILITY` 
 | **Ears** | `LEFT_EAR_X` `LEFT_EAR_Y` `LEFT_EAR_Z` `LEFT_EAR_VISIBILITY` `RIGHT_EAR_X` `RIGHT_EAR_Y` `RIGHT_EAR_Z` `RIGHT_EAR_VISIBILITY`|
+
+
+## Inputs Values
+
+- **X**: Controls the left-to-right position.
+- **Y**: Controls the top-to-bottom position.
+- **Z**: Controls the backward-to-forward position.
+- **VISIBILITY**: Controls the visibility, from visible to hidden.
+
+| X: left-to-right position | Y: top-to-bottom position | Z: backward-to-forward position |
+| --- | --- | --- |
+| ![parameter_x](https://github.com/jellydreams/VTS-Fullbody-Tracking/assets/151779294/47b718da-f9b6-4406-b8a4-f700d65033e0) | ![parameter_y](https://github.com/jellydreams/VTS-Fullbody-Tracking/assets/151779294/ebf8b406-2c69-47ff-ac1f-0706e96a7791) | ![parameter_z](https://github.com/jellydreams/VTS-Fullbody-Tracking/assets/151779294/612bd725-9a4f-49f9-8ee3-a740d3c070c4) |
+
+Each body part uses another body part as its center.
+
+- When the value is 0.0, it aligns with the center.
+- Values between 0 and -10: positions below or to the right of the center.
+- Values between 0 and 10: positions above or to the left of the center.
+
+For wrist: the elbow is the center.
+
+![parameter_wrist](https://github.com/jellydreams/VTS-Fullbody-Tracking/assets/151779294/daface8b-0d9d-4374-bd2d-51f46c2e6fec)
+
+For Elbow: the Shoulder is the center. <br>
+For Shoulder: the Hip is the center. <br>
+For Knee: the Hip is the center. <br>
+For Ankle: the Knee is the center. <br>
+For Heel: the Ankle is the center. <br>
+For Foot Index: the Ankle is the center. <br>
+For Knuckle: the Wrist is the center.
 
 ## Configuration Positions
 
