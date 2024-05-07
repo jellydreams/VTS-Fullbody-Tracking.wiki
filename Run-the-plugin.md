@@ -9,9 +9,10 @@
 1. Open VTube Studio
 2. Double-click on the executable file `VTS_Fullbody_Tracking.exe` to launch the plugin
 3. A small settings window will appear. Select your camera and click on the 'Start Tracking' button
-4. Allow the plugin in vtube Studio
-5. In your model's parameter settings, you can now choose body parts X, Y, Z coordinates, and visibility as inputs
-6. A window displaying a preview of pose tracking will appear.
+4. Allow the plugin in VTube Studio, port should be: `8001`.
+5. A window displaying a preview of pose tracking will appear.
+6. In your model's parameter settings, you can now choose body parts X, Y, Z coordinates, and visibility as inputs
+
 
 If you dont know how plugin work in VTube Studio, you can find more infos in the official documentation: 
 [Vtube Studio Documentation - How to use Plugin](https://github.com/DenchiSoft/VTubeStudio/wiki/Plugins#how-to-use-plugins)
