@@ -32,7 +32,6 @@ Press `q` or `ESC` in the Tracking Preview window to stop the plugin.
 
 ## Options Preview
 - **Peview Camera**: Displays the image captured by the camera
-- **Annotated Values**: Shows the X, Y, Z values for each body part
 
 | default                                                  | Preview Camera                                                       | 
 |----------------------------------------------------------|----------------------------------------------------------------------|
