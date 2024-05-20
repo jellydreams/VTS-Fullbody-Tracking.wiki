@@ -30,7 +30,7 @@ After you imported configuration for one model in Vtube Studio, you can [copy th
 Keep in mind that the "Copy Setup" method will ERASE the current configuration of your model ! 
 
 ## Additional Information
-- The inputs are set to their maximum and minimum values
+- The inputs are set to their maximum and minimum values; you will need to adjust the input parameters with your tracking.
 - Red output parameters indicate that the parameter does not exist in the model
 
 ![configuration-parameter](https://github.com/jellydreams/VTS-Fullbody-Tracking/assets/151779294/b23b17eb-6291-4112-8ebc-98a34272cb79)
