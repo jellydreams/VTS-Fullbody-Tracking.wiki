@@ -1,6 +1,6 @@
 # How Configure Model in Vtube Studio
 
-You will need to select 'Input' from the plugin parameters and 'Output' from your Live2D model's parameters
+You will need to select 'Input' from the plugin parameters and 'Output' from your Live2D model's parameters <br> 
 See Vtube Studio Documentation: [VTS-Model-Setting](https://github.com/DenchiSoft/VTubeStudio/wiki/VTS-Model-Settings#vts-parameter-setup)
 
 **Note**: Parameters with physics cannot be controlled by the plugin due to [physics priority](https://github.com/DenchiSoft/VTubeStudio/wiki/Interaction-between-Animations%2C-Tracking%2C-Physics%2C-etc.)
