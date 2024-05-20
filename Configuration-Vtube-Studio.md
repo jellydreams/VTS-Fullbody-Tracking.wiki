@@ -29,7 +29,7 @@ This file contains a list of all input parameters available with the plugin.
 After you imported configuration for one model in Vtube Studio, you can [copy the setup for your model in Vtube Studio](https://github.com/DenchiSoft/VTubeStudio/wiki/Copy-config-between-models). <br> 
 Keep in mind that the "Copy Setup" method will ERASE the current configuration of your model ! 
 
-### Additional Informations
+## Additional Informations
 - The inputs are set to their maximum and minimum values
 - Red output parameters indicate that the parameter does not exist in the model
 
