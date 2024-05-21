@@ -49,7 +49,7 @@ For Shoulder: the Hip is the center. <br>
 For Knee: the Hip is the center. <br>
 For Ankle: the Knee is the center. <br>
 For Heel: the Ankle is the center. <br>
-For Foot Index: the Ankle is the center. <br>
+For Foot Index: the Heel is the center. <br>
 For Knuckle: the Wrist is the center.
 
 ## Configuration Positions
