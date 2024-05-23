@@ -1,9 +1,19 @@
 # How Configure Model in Vtube Studio
 
-You will need to select 'Input' from the plugin parameters and 'Output' from your Live2D model's parameters <br> 
+## Configure Input and Output Parameters
+In the Model Parameter Settings panel, you need to set up which Live2D Model Parameters will be controlled by the Custom Parameter Tracking of the plugin.
+
+- **Input**: The tracking parameter that will control the parameter of your Live2D model.
+- **Ouput**: The Live2D model parameter that will be controlled.
+
+![configuration-input-parameter](https://github.com/jellydreams/VTS-Fullbody-Tracking/assets/151779294/194a69b4-e3d6-4ccd-a024-9d38297d229f)
+
 See Vtube Studio Documentation: [VTS-Model-Setting](https://github.com/DenchiSoft/VTubeStudio/wiki/VTS-Model-Settings#vts-parameter-setup)
 
 **Note**: Parameters with physics cannot be controlled by the plugin due to [physics priority](https://github.com/DenchiSoft/VTubeStudio/wiki/Interaction-between-Animations%2C-Tracking%2C-Physics%2C-etc.)
+
+## Configure Min/Max Input
+
 
 # Pre-Configuration File
 
