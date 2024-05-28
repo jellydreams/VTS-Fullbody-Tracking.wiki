@@ -1,25 +1,10 @@
-## List of Parameters
 
-The VTS Fullbody Tracking plugin allows you to control 25 body parts.
+
+The VTS Fullbody Tracking plugin allows you to control 23 body parts.
 
 ![](https://github.com/jellydreams/VTS-Fullbody-Tracking/blob/master/readme_img/list_bodyparts.png)
 
-This plugin will create 100 new parameters in Vtube Studio, for each body part a parameter `_X`, `_Y`, `_Z` and `_VISIBILITY` will be available.
-
-|               | Vtube Studio Parameters |
-|---------------|-------------------------|
-| **Shoulders** | `LEFT_SHOULDER_X` `LEFT_SHOULDER_Y` `LEFT_SHOULDER_Z` `LEFT_SHOULDER_VISIBILITY` `RIGHT_SHOULDER_X` `RIGHT_SHOULDER_Y` `RIGHT_SHOULDER_Z` `RIGHT_SHOULDER_VISIBILITY` |
-| **Elbows**    | `LEFT_ELBOW_X` `LEFT_ELBOW_Y` `LEFT_ELBOW_Z` `LEFT_ELBOW_VISIBILITY` `RIGHT_ELBOW_X` `RIGHT_ELBOW_Y` `RIGHT_ELBOW_Z` `RIGHT_ELBOW_VISIBILITY` |
-| **Wrists**  | `LEFT_WRIST_X` `LEFT_WRIST_Y` `LEFT_WRIST_Z` `LEFT_WRIST_VISIBILITY` `RIGHT_WRIST_X` `RIGHT_WRIST_Y` `RIGHT_WRIST_Z` `RIGHT_WRIST_VISIBILITY` |
-| **Pinkies**    | `LEFT_PINKY_X` `LEFT_PINKY_Y` `LEFT_PINKY_Z` `LEFT_PINKY_VISIBILITY` `RIGHT_PINKY_X` `RIGHT_PINKY_Y` `RIGHT_PINKY_Z` `RIGHT_PINKY_VISIBILITY`  |
-| **Indexs**    | `LEFT_INDEX_X` `LEFT_INDEX_Y` `LEFT_INDEX_Z` `LEFT_INDEX_VISIBILITY` `RIGHT_INDEX_X` `RIGHT_INDEX_Y` `RIGHT_INDEX_Z` `RIGHT_INDEX_VISIBILITY` |
-| **Thumbs**    | `LEFT_THUMB_X` `LEFT_THUMB_Y` `LEFT_THUMB_Z` `LEFT_THUMB_VISIBILITY` `RIGHT_THUMB_X` `RIGHT_THUMB_Y` `RIGHT_THUMB_Z` `RIGHT_THUMB_VISIBILITY` |
-| **Hips**  | `HIPS_ROTATION_X` `HIPS_ROTATION_Y` `HIPS_ROTATION_Z` `HIPS_ROTATION_VISIBILITY` `HIPS_POSITION_X` `HIPS_POSITION_Y` `HIPS_POSITION_Z` HIPS_POSITIONP_VISIBILITY` |
-| **Knees**     | `LEFT_KNEE_X` `LEFT_KNEE_Y` `LEFT_KNEE_Z` `LEFT_KNEE_VISIBILITY` `RIGHT_KNEE_X` `RIGHT_KNEE_Y` `RIGHT_KNEE_Z` `RIGHT_KNEE_VISIBILITY`   |
-| **Ankles**    | `LEFT_ANKLE_X` `LEFT_ANKLE_Y` `LEFT_ANKLE_Z` `LEFT_ANKLE_VISIBILITY` `RIGHT_ANKLE_X` `RIGHT_ANKLE_Y` `RIGHT_ANKLE_Z` `RIGHT_ANKLE_VISIBILITY` |
-| **Heels** | `LEFT_HEEL_X` `LEFT_HEEL_Y` `LEFT_HEEL_Z` `LEFT_HEEL_VISIBILITY` `RIGHT_HEEL_X` `RIGHT_HEEL_Y` `RIGHT_HEEL_Z` `RIGHT_HEEL_VISIBILITY`|
-| **Feet** | `LEFT_FOOT_INDEX_X` `LEFT_FOOT_INDEX_Y` `LEFT_FOOT_INDEX_Z` `LEFT_FOOT_INDEX_VISIBILITY` `RIGHT_FOOT_INDEX_X` `RIGHT_FOOT_INDEX_Y` `RIGHT_FOOT_INDEX_Z` `RIGHT_FOOT_INDEX_VISIBILITY` |
-
+This plugin will create 92 new parameters in Vtube Studio, for each body part a parameter `_X`, `_Y`, `_Z` and `_VISIBILITY` will be available.
 
 ## Inputs Values
 
@@ -38,17 +23,38 @@ Each body part uses another body part as its center.
 - Values between 0 and -10: positions below or to the right of the center.
 - Values between 0 and 10: positions above or to the left of the center.
 
-For wrist: the elbow is the center.
+## List of Parameters
+
+| Bodypart           | Vtube Studio Parameters                                                                      | Bodypart center       |
+|--------------------|----------------------------------------------------------------------------------------------|-----------------------|
+| **Clavicles**      | `CLAVICLES_X` `CLAVICLES_Y` `CLAVICLES_Z` `CLAVICLES_VISIBILITY`                             | Left Hip              |
+| **Left Shoulder**  | `LEFT_SHOULDER_X` `LEFT_SHOULDER_Y` `LEFT_SHOULDER_Z` `LEFT_SHOULDER_VISIBILITY`             | Right Shoulder        |
+| **Right Shoulder** | `RIGHT_SHOULDER_X` `RIGHT_SHOULDER_Y` `RIGHT_SHOULDER_Z` `RIGHT_SHOULDER_VISIBILITY`         | Left Shoulder         |
+| **Left Elbow**     | `LEFT_ELBOW_X` `LEFT_ELBOW_Y` `LEFT_ELBOW_Z` `LEFT_ELBOW_VISIBILITY`                         | Left Shoulder         |
+| **Right Elbow**    | `RIGHT_ELBOW_X` `RIGHT_ELBOW_Y` `RIGHT_ELBOW_Z` `RIGHT_ELBOW_VISIBILITY`                     | Right Shoulder        |
+| **Left Wrist**     | `LEFT_WRIST_X` `LEFT_WRIST_Y` `LEFT_WRIST_Z` `LEFT_WRIST_VISIBILITY`                         | Left Elbow            |
+| **Right Wrist**    | `RIGHT_WRIST_X` `RIGHT_WRIST_Y` `RIGHT_WRIST_Z` `RIGHT_WRIST_VISIBILITY`                     | Right Elbow           |
+| **Left Pinky**     | `LEFT_PINKY_X` `LEFT_PINKY_Y` `LEFT_PINKY_Z` `LEFT_PINKY_VISIBILITY`                         | Left Wrist            |
+| **Right Pinky**    | `RIGHT_PINKY_X` `RIGHT_PINKY_Y` `RIGHT_PINKY_Z` `RIGHT_PINKY_VISIBILITY`                     | Right Wrist           |
+| **Left Index**     | `LEFT_INDEX_X` `LEFT_INDEX_Y` `LEFT_INDEX_Z` `LEFT_INDEX_VISIBILITY`                         | Left Wrist            |
+| **Right Index**    | `RIGHT_INDEX_X` `RIGHT_INDEX_Y` `RIGHT_INDEX_Z` `RIGHT_INDEX_VISIBILITY`                     | Right Wrist           |
+| **Left Thumb**     | `LEFT_THUMB_X` `LEFT_THUMB_Y` `LEFT_THUMB_Z` `LEFT_THUMB_VISIBILITY`                         | Left Wrist            |
+| **Right Thumb**    | `RIGHT_THUMB_X` `RIGHT_THUMB_Y` `RIGHT_THUMB_Z` `RIGHT_THUMB_VISIBILITY`                     | Right Wrist           |
+| **Hips Rotation**  | `HIPS_ROTATION_X` `HIPS_ROTATION_Y` `HIPS_ROTATION_Z` `HIPS_ROTATION_VISIBILITY`             | Right Hip             |
+| **Hips Position**  | `HIPS_POSITION_X` `HIPS_POSITION_Y` `HIPS_POSITION_Z` `HIPS_POSITION_VISIBILITY`             | Top-Left Corner Image |
+| **Left Knee**      | `LEFT_KNEE_X` `LEFT_KNEE_Y` `LEFT_KNEE_Z` `LEFT_KNEE_VISIBILITY`                             | Left Hip              |
+| **Right Knee**     | `RIGHT_KNEE_X` `RIGHT_KNEE_Y` `RIGHT_KNEE_Z` `RIGHT_KNEE_VISIBILITY`                         | Right Hip             |
+| **Left Ankle**     | `LEFT_ANKLE_X` `LEFT_ANKLE_Y` `LEFT_ANKLE_Z` `LEFT_ANKLE_VISIBILITY`                         | *Left Knee            |
+| **Right Ankle**    | `RIGHT_ANKLE_X` `RIGHT_ANKLE_Y` `RIGHT_ANKLE_Z` `RIGHT_ANKLE_VISIBILITY`                     | Right Knee            |
+| **Left Heel**      | `LEFT_HEEL_X` `LEFT_HEEL_Y` `LEFT_HEEL_Z` `LEFT_HEEL_VISIBILITY`                             | Left Ankle            |
+| **Right Heel**     | `RIGHT_HEEL_X` `RIGHT_HEEL_Y` `RIGHT_HEEL_Z` `RIGHT_HEEL_VISIBILITY`                         | Right Ankle           |
+| **Left Foot**      | `LEFT_FOOT_INDEX_X` `LEFT_FOOT_INDEX_Y` `LEFT_FOOT_INDEX_Z` `LEFT_FOOT_INDEX_VISIBILITY`     | Left Heel             |
+| **Right Foot**     | `RIGHT_FOOT_INDEX_X` `RIGHT_FOOT_INDEX_Y` `RIGHT_FOOT_INDEX_Z` `RIGHT_FOOT_INDEX_VISIBILITY` | Right Foot            |
+
+
+Exemple Left wrist where the elbow is the center.
 
 ![parameter_wrist](https://github.com/jellydreams/VTS-Fullbody-Tracking/assets/151779294/daface8b-0d9d-4374-bd2d-51f46c2e6fec)
-
-For Elbow: the Shoulder is the center. <br>
-For Shoulder: the Hip is the center. <br>
-For Knee: the Hip is the center. <br>
-For Ankle: the Knee is the center. <br>
-For Heel: the Ankle is the center. <br>
-For Foot Index: the Heel is the center. <br>
-For Knuckle: the Wrist is the center.
 
 ## Configuration Positions
 
@@ -70,19 +76,18 @@ Use these positions to configure knees, ankles, heels, and feet.
 
 ### Hips
 
-Use these positions to configure Right Hip
+Use these positions to configure Hips Position
 
-| Right Hip X minimum | Right Hip X maximum | Right Hip Y minimum | Right Hip Y maximum |
+| Hips Position X minimum | Hips Position X maximum | Hips Position Y minimum | Hips Position Y maximum |
 | ------ | ------ | ------ | ------ |
-| ![right hip X minimum](https://github.com/jellydreams/VTS-Fullbody-Tracking/assets/151779294/78c46de2-c93e-41e1-9f1a-143796e51267) | ![right hip X maximum](https://github.com/jellydreams/VTS-Fullbody-Tracking/assets/151779294/eabb3205-56b8-4ae6-bc0e-5141228fe445) | ![right hip y minimum](https://github.com/jellydreams/VTS-Fullbody-Tracking/assets/151779294/022179c8-0933-4466-9edf-41abddbf64d3) | ![right hip y maximum](https://github.com/jellydreams/VTS-Fullbody-Tracking/assets/151779294/971fdf18-2be6-40c1-8121-390c77825f10)
+| ![Hips Position X minimum](https://github.com/jellydreams/VTS-Fullbody-Tracking/assets/151779294/78c46de2-c93e-41e1-9f1a-143796e51267) | ![Hips Position X maximum](https://github.com/jellydreams/VTS-Fullbody-Tracking/assets/151779294/eabb3205-56b8-4ae6-bc0e-5141228fe445) | ![Hips Position y minimum](https://github.com/jellydreams/VTS-Fullbody-Tracking/assets/151779294/022179c8-0933-4466-9edf-41abddbf64d3) | ![Hips Position y maximum](https://github.com/jellydreams/VTS-Fullbody-Tracking/assets/151779294/971fdf18-2be6-40c1-8121-390c77825f10)
 
 
-Use these positions to configure Left Hip
+Use these positions to configure Hips Rotation
 
-
-| Left Hip X minimum | Left Hip X maximum | Left Hip Y minimum | Left Hip Y maximum |
+| Hips Rotation X minimum | Hips Rotation X maximum | Hips Rotation Y minimum | Hips Rotation Y maximum |
 | ------ | ------ | ------ | ------ |
-| | | ![left hip X minimum](https://github.com/jellydreams/VTS-Fullbody-Tracking/assets/151779294/4526ee3a-601b-4e5b-a2a8-a9b61eff45f7) | ![left hip X maximum](https://github.com/jellydreams/VTS-Fullbody-Tracking/assets/151779294/6a2ad8ab-dd50-45db-972c-e08cc1567c42) |
+| | | ![Hips Rotation X minimum](https://github.com/jellydreams/VTS-Fullbody-Tracking/assets/151779294/4526ee3a-601b-4e5b-a2a8-a9b61eff45f7) | ![Hips Rotation X maximum](https://github.com/jellydreams/VTS-Fullbody-Tracking/assets/151779294/6a2ad8ab-dd50-45db-972c-e08cc1567c42) |
 
 
 
