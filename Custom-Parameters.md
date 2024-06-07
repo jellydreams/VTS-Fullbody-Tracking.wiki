@@ -11,7 +11,7 @@ This plugin will create 92 new parameters in Vtube Studio, for each body part a 
 - **X**: Controls the left-to-right position.
 - **Y**: Controls the top-to-bottom position.
 - **Z**: Controls the backward-to-forward position.
-- **VISIBILITY**: Controls the visibility, from visible to hidden.
+- **VISIBILITY**: Controls the visibility, from visible to hidden (occluded by another body part).
 
 | X: left-to-right position | Y: top-to-bottom position | Z: backward-to-forward position |
 | --- | --- | --- |
