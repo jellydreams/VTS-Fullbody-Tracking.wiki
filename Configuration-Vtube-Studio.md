@@ -41,6 +41,6 @@ Keep in mind that the "Copy Setup" method will ERASE the current configuration o
 
 ## Additional Information
 - The inputs are set to their maximum and minimum values; you will need to adjust the input parameters with your tracking.
-- Red output parameters indicate that the parameter does not exist in the model
+- Red output parameters indicate that the parameter does not exist in the model. You can replace the output with a parameter that exists in your model or remove the configuration if it is not needed.
 
 ![configuration-parameter](https://github.com/jellydreams/VTS-Fullbody-Tracking/assets/151779294/b23b17eb-6291-4112-8ebc-98a34272cb79)
