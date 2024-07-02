@@ -10,7 +10,7 @@ In the Model Parameter Settings panel, you need to set up which Live2D Model Par
 
 See Vtube Studio Documentation: [VTS-Model-Setting](https://github.com/DenchiSoft/VTubeStudio/wiki/VTS-Model-Settings#vts-parameter-setup)
 
-**Note**: Parameters with physics cannot be controlled by the plugin due to [physics priority](https://github.com/DenchiSoft/VTubeStudio/wiki/Interaction-between-Animations%2C-Tracking%2C-Physics%2C-etc.)
+**Note**: Parameters with physics cannot be controlled due to [priority system](https://github.com/DenchiSoft/VTubeStudio/wiki/Interaction-between-Animations%2C-Tracking%2C-Physics%2C-etc.)
 
 ## Configure Min/Max Input
 
