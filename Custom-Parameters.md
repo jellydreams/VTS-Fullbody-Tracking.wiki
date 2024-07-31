@@ -41,16 +41,16 @@ Each body part uses another body part as its center.
 | **Left Thumb**     | `LEFT_THUMB_X` `LEFT_THUMB_Y` `LEFT_THUMB_Z` `LEFT_THUMB_VISIBILITY`                         | Left Wrist            |
 | **Right Thumb**    | `RIGHT_THUMB_X` `RIGHT_THUMB_Y` `RIGHT_THUMB_Z` `RIGHT_THUMB_VISIBILITY`                     | Right Wrist           |
 | **Hips Rotation**  | `HIPS_ROTATION_X` `HIPS_ROTATION_Y` `HIPS_ROTATION_Z` `HIPS_ROTATION_VISIBILITY`             | Right Hip             |
-| **Hips Position**  | `HIPS_POSITION_X` `HIPS_POSITION_Y` `HIPS_POSITION_Z` `HIPS_POSITION_VISIBILITY`             | Top-Left Corner Image |
+| **Hips Position**  | `HIPS_POSITION_X` `HIPS_POSITION_Y` `HIPS_POSITION_Z` `HIPS_POSITION_VISIBILITY`             | Body Center           |
 | **Left Knee**      | `LEFT_KNEE_X` `LEFT_KNEE_Y` `LEFT_KNEE_Z` `LEFT_KNEE_VISIBILITY`                             | Left Hip              |
 | **Right Knee**     | `RIGHT_KNEE_X` `RIGHT_KNEE_Y` `RIGHT_KNEE_Z` `RIGHT_KNEE_VISIBILITY`                         | Right Hip             |
-| **Left Ankle**     | `LEFT_ANKLE_X` `LEFT_ANKLE_Y` `LEFT_ANKLE_Z` `LEFT_ANKLE_VISIBILITY`                         | Left Knee            |
+| **Left Ankle**     | `LEFT_ANKLE_X` `LEFT_ANKLE_Y` `LEFT_ANKLE_Z` `LEFT_ANKLE_VISIBILITY`                         | Left Knee             |
 | **Right Ankle**    | `RIGHT_ANKLE_X` `RIGHT_ANKLE_Y` `RIGHT_ANKLE_Z` `RIGHT_ANKLE_VISIBILITY`                     | Right Knee            |
 | **Left Heel**      | `LEFT_HEEL_X` `LEFT_HEEL_Y` `LEFT_HEEL_Z` `LEFT_HEEL_VISIBILITY`                             | Left Ankle            |
 | **Right Heel**     | `RIGHT_HEEL_X` `RIGHT_HEEL_Y` `RIGHT_HEEL_Z` `RIGHT_HEEL_VISIBILITY`                         | Right Ankle           |
 | **Left Foot**      | `LEFT_FOOT_INDEX_X` `LEFT_FOOT_INDEX_Y` `LEFT_FOOT_INDEX_Z` `LEFT_FOOT_INDEX_VISIBILITY`     | Left Heel             |
 | **Right Foot**     | `RIGHT_FOOT_INDEX_X` `RIGHT_FOOT_INDEX_Y` `RIGHT_FOOT_INDEX_Z` `RIGHT_FOOT_INDEX_VISIBILITY` | Right Foot            |
-
+| **Body**           | `BODY_X` `BODY_Y` `BODY_Z` `BODY_VISIBILITY`                                                 | Hip coordinates in the image |
 
 Exemple Left wrist where the elbow is the center.
 
@@ -74,14 +74,15 @@ Use these positions to configure knees, ankles, heels, and feet.
 | ------ | ------ | ------ | ------ |
 | ![left Leg X minimum](https://github.com/jellydreams/VTS-Fullbody-Tracking/assets/151779294/10e98b43-facd-4326-b1eb-77458371ce63) | ![left Leg X maximmum](https://github.com/jellydreams/VTS-Fullbody-Tracking/assets/151779294/bfaccd03-56d7-4684-9e79-a640724d26a0) | ![left Leg Y minimum](https://github.com/jellydreams/VTS-Fullbody-Tracking/assets/151779294/beb58468-4e89-4790-8b13-207abbb8f175) | ![left Leg Y maximum](https://github.com/jellydreams/VTS-Fullbody-Tracking/assets/151779294/a9288b32-1a40-4226-8438-a968e84876c8)
 
-### Hips
+### Body
 
 Use these positions to configure Hips Position
 
-| Hips Position X minimum | Hips Position X maximum | Hips Position Y minimum | Hips Position Y maximum |
+| Body X minimum | Body X maximum | Body Y minimum | Body Y maximum |
 | ------ | ------ | ------ | ------ |
-| ![Hips Position X minimum](https://github.com/jellydreams/VTS-Fullbody-Tracking/assets/151779294/78c46de2-c93e-41e1-9f1a-143796e51267) | ![Hips Position X maximum](https://github.com/jellydreams/VTS-Fullbody-Tracking/assets/151779294/eabb3205-56b8-4ae6-bc0e-5141228fe445) | ![Hips Position y minimum](https://github.com/jellydreams/VTS-Fullbody-Tracking/assets/151779294/022179c8-0933-4466-9edf-41abddbf64d3) | ![Hips Position y maximum](https://github.com/jellydreams/VTS-Fullbody-Tracking/assets/151779294/971fdf18-2be6-40c1-8121-390c77825f10)
+| ![Body X minimum](https://github.com/jellydreams/VTS-Fullbody-Tracking/assets/151779294/78c46de2-c93e-41e1-9f1a-143796e51267) | ![Body X maximum](https://github.com/jellydreams/VTS-Fullbody-Tracking/assets/151779294/eabb3205-56b8-4ae6-bc0e-5141228fe445) | ![Body y minimum](https://github.com/jellydreams/VTS-Fullbody-Tracking/assets/151779294/022179c8-0933-4466-9edf-41abddbf64d3) | ![Body y maximum](https://github.com/jellydreams/VTS-Fullbody-Tracking/assets/151779294/971fdf18-2be6-40c1-8121-390c77825f10)
 
+### Hips
 
 Use these positions to configure Hips Rotation
 
