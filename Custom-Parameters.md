@@ -40,7 +40,7 @@ Each body part uses another body part as its center.
 | **Right Index**    | `RIGHT_INDEX_X` `RIGHT_INDEX_Y` `RIGHT_INDEX_Z` `RIGHT_INDEX_VISIBILITY`                     | Right Wrist           |
 | **Left Thumb**     | `LEFT_THUMB_X` `LEFT_THUMB_Y` `LEFT_THUMB_Z` `LEFT_THUMB_VISIBILITY`                         | Left Wrist            |
 | **Right Thumb**    | `RIGHT_THUMB_X` `RIGHT_THUMB_Y` `RIGHT_THUMB_Z` `RIGHT_THUMB_VISIBILITY`                     | Right Wrist           |
-| **Hips Rotation**  | `HIPS_ROTATION_X` `HIPS_ROTATION_Y` `HIPS_ROTATION_Z` `HIPS_ROTATION_VISIBILITY`             | Right Hip             |
+| **Hips Rotation**  | `HIPS_ROTATION_X` `HIPS_ROTATION_Y` `HIPS_ROTATION_Z` `HIPS_ROTATION_VISIBILITY`             | Hips Center           |
 | **Hips Position**  | `HIPS_POSITION_X` `HIPS_POSITION_Y` `HIPS_POSITION_Z` `HIPS_POSITION_VISIBILITY`             | Body Center           |
 | **Left Knee**      | `LEFT_KNEE_X` `LEFT_KNEE_Y` `LEFT_KNEE_Z` `LEFT_KNEE_VISIBILITY`                             | Left Hip              |
 | **Right Knee**     | `RIGHT_KNEE_X` `RIGHT_KNEE_Y` `RIGHT_KNEE_Z` `RIGHT_KNEE_VISIBILITY`                         | Right Hip             |
