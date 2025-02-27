@@ -4,14 +4,13 @@ The VTS Fullbody Tracking plugin allows you to control 23 body parts.
 
 ![](https://github.com/jellydreams/VTS-Fullbody-Tracking/blob/master/readme_img/list_bodyparts.png)
 
-This plugin will create 92 new parameters in Vtube Studio, for each body part a parameter `_X`, `_Y`, `_Z` and `_VISIBILITY` will be available.
+This plugin will create new parameters in VTube Studio, for each body part a parameter `_X`, `_Y`, `_Z` will be available.
 
 ## Inputs Values
 
 - **X**: Controls the left-to-right position.
 - **Y**: Controls the top-to-bottom position.
 - **Z**: Controls the backward-to-forward position.
-- **VISIBILITY**: Controls the visibility, from visible to hidden (occluded by another body part).
 
 | X: left-to-right position | Y: top-to-bottom position | Z: backward-to-forward position |
 | --- | --- | --- |
@@ -27,30 +26,30 @@ Each body part uses another body part as its center.
 
 | Bodypart           | Vtube Studio Parameters                                                                      | Bodypart center       |
 |--------------------|----------------------------------------------------------------------------------------------|-----------------------|
-| **Clavicles**      | `CLAVICLES_X` `CLAVICLES_Y` `CLAVICLES_Z` `CLAVICLES_VISIBILITY`                             | Left Hip              |
-| **Left Shoulder**  | `LEFT_SHOULDER_X` `LEFT_SHOULDER_Y` `LEFT_SHOULDER_Z` `LEFT_SHOULDER_VISIBILITY`             | Right Shoulder        |
-| **Right Shoulder** | `RIGHT_SHOULDER_X` `RIGHT_SHOULDER_Y` `RIGHT_SHOULDER_Z` `RIGHT_SHOULDER_VISIBILITY`         | Left Shoulder         |
-| **Left Elbow**     | `LEFT_ELBOW_X` `LEFT_ELBOW_Y` `LEFT_ELBOW_Z` `LEFT_ELBOW_VISIBILITY`                         | Left Shoulder         |
-| **Right Elbow**    | `RIGHT_ELBOW_X` `RIGHT_ELBOW_Y` `RIGHT_ELBOW_Z` `RIGHT_ELBOW_VISIBILITY`                     | Right Shoulder        |
-| **Left Wrist**     | `LEFT_WRIST_X` `LEFT_WRIST_Y` `LEFT_WRIST_Z` `LEFT_WRIST_VISIBILITY`                         | Left Elbow            |
-| **Right Wrist**    | `RIGHT_WRIST_X` `RIGHT_WRIST_Y` `RIGHT_WRIST_Z` `RIGHT_WRIST_VISIBILITY`                     | Right Elbow           |
-| **Left Pinky**     | `LEFT_PINKY_X` `LEFT_PINKY_Y` `LEFT_PINKY_Z` `LEFT_PINKY_VISIBILITY`                         | Left Wrist            |
-| **Right Pinky**    | `RIGHT_PINKY_X` `RIGHT_PINKY_Y` `RIGHT_PINKY_Z` `RIGHT_PINKY_VISIBILITY`                     | Right Wrist           |
-| **Left Index**     | `LEFT_INDEX_X` `LEFT_INDEX_Y` `LEFT_INDEX_Z` `LEFT_INDEX_VISIBILITY`                         | Left Wrist            |
-| **Right Index**    | `RIGHT_INDEX_X` `RIGHT_INDEX_Y` `RIGHT_INDEX_Z` `RIGHT_INDEX_VISIBILITY`                     | Right Wrist           |
-| **Left Thumb**     | `LEFT_THUMB_X` `LEFT_THUMB_Y` `LEFT_THUMB_Z` `LEFT_THUMB_VISIBILITY`                         | Left Wrist            |
-| **Right Thumb**    | `RIGHT_THUMB_X` `RIGHT_THUMB_Y` `RIGHT_THUMB_Z` `RIGHT_THUMB_VISIBILITY`                     | Right Wrist           |
-| **Hips Rotation**  | `HIPS_ROTATION_X` `HIPS_ROTATION_Y` `HIPS_ROTATION_Z` `HIPS_ROTATION_VISIBILITY`             | Hips Center           |
-| **Hips Position**  | `HIPS_POSITION_X` `HIPS_POSITION_Y` `HIPS_POSITION_Z` `HIPS_POSITION_VISIBILITY`             | Body Center           |
-| **Left Knee**      | `LEFT_KNEE_X` `LEFT_KNEE_Y` `LEFT_KNEE_Z` `LEFT_KNEE_VISIBILITY`                             | Left Hip              |
-| **Right Knee**     | `RIGHT_KNEE_X` `RIGHT_KNEE_Y` `RIGHT_KNEE_Z` `RIGHT_KNEE_VISIBILITY`                         | Right Hip             |
-| **Left Ankle**     | `LEFT_ANKLE_X` `LEFT_ANKLE_Y` `LEFT_ANKLE_Z` `LEFT_ANKLE_VISIBILITY`                         | Left Knee             |
-| **Right Ankle**    | `RIGHT_ANKLE_X` `RIGHT_ANKLE_Y` `RIGHT_ANKLE_Z` `RIGHT_ANKLE_VISIBILITY`                     | Right Knee            |
-| **Left Heel**      | `LEFT_HEEL_X` `LEFT_HEEL_Y` `LEFT_HEEL_Z` `LEFT_HEEL_VISIBILITY`                             | Left Ankle            |
-| **Right Heel**     | `RIGHT_HEEL_X` `RIGHT_HEEL_Y` `RIGHT_HEEL_Z` `RIGHT_HEEL_VISIBILITY`                         | Right Ankle           |
-| **Left Foot**      | `LEFT_FOOT_INDEX_X` `LEFT_FOOT_INDEX_Y` `LEFT_FOOT_INDEX_Z` `LEFT_FOOT_INDEX_VISIBILITY`     | Left Heel             |
-| **Right Foot**     | `RIGHT_FOOT_INDEX_X` `RIGHT_FOOT_INDEX_Y` `RIGHT_FOOT_INDEX_Z` `RIGHT_FOOT_INDEX_VISIBILITY` | Right Foot            |
-| **Body**           | `BODY_X` `BODY_Y` `BODY_Z` `BODY_VISIBILITY`                                                 | Hip coordinates in the image |
+| **Clavicles**      | `CLAVICLES_X` `CLAVICLES_Y` `CLAVICLES_Z`                         | Left Hip              |
+| **Left Shoulder**  | `LEFT_SHOULDER_X` `LEFT_SHOULDER_Y` `LEFT_SHOULDER_Z`             | Right Shoulder        |
+| **Right Shoulder** | `RIGHT_SHOULDER_X` `RIGHT_SHOULDER_Y` `RIGHT_SHOULDER_Z`          | Left Shoulder         |
+| **Left Elbow**     | `LEFT_ELBOW_X` `LEFT_ELBOW_Y` `LEFT_ELBOW_Z`                      | Left Shoulder         |
+| **Right Elbow**    | `RIGHT_ELBOW_X` `RIGHT_ELBOW_Y` `RIGHT_ELBOW_Z`                   | Right Shoulder        |
+| **Left Wrist**     | `LEFT_WRIST_X` `LEFT_WRIST_Y` `LEFT_WRIST_Z`                      | Left Elbow            |
+| **Right Wrist**    | `RIGHT_WRIST_X` `RIGHT_WRIST_Y` `RIGHT_WRIST_Z`                   | Right Elbow           |
+| **Left Pinky**     | `LEFT_PINKY_X` `LEFT_PINKY_Y` `LEFT_PINKY_Z`                      | Left Wrist            |
+| **Right Pinky**    | `RIGHT_PINKY_X` `RIGHT_PINKY_Y` `RIGHT_PINKY_Z`                      | Right Wrist           |
+| **Left Index**     | `LEFT_INDEX_X` `LEFT_INDEX_Y` `LEFT_INDEX_Z`                       | Left Wrist            |
+| **Right Index**    | `RIGHT_INDEX_X` `RIGHT_INDEX_Y` `RIGHT_INDEX_Z`                     | Right Wrist           |
+| **Left Thumb**     | `LEFT_THUMB_X` `LEFT_THUMB_Y` `LEFT_THUMB_Z`                       | Left Wrist            |
+| **Right Thumb**    | `RIGHT_THUMB_X` `RIGHT_THUMB_Y` `RIGHT_THUMB_Z`                    | Right Wrist           |
+| **Hips Rotation**  | `HIPS_ROTATION_X` `HIPS_ROTATION_Y` `HIPS_ROTATION_Z`              | Hips Center           |
+| **Hips Position**  | `HIPS_POSITION_X` `HIPS_POSITION_Y` `HIPS_POSITION_Z`           | Body Center           |
+| **Left Knee**      | `LEFT_KNEE_X` `LEFT_KNEE_Y` `LEFT_KNEE_Z`                           | Left Hip              |
+| **Right Knee**     | `RIGHT_KNEE_X` `RIGHT_KNEE_Y` `RIGHT_KNEE_Z`                      | Right Hip             |
+| **Left Ankle**     | `LEFT_ANKLE_X` `LEFT_ANKLE_Y` `LEFT_ANKLE_Z`                        | Left Knee             |
+| **Right Ankle**    | `RIGHT_ANKLE_X` `RIGHT_ANKLE_Y` `RIGHT_ANKLE_Z`                     | Right Knee            |
+| **Left Heel**      | `LEFT_HEEL_X` `LEFT_HEEL_Y` `LEFT_HEEL_Z`                             | Left Ankle            |
+| **Right Heel**     | `RIGHT_HEEL_X` `RIGHT_HEEL_Y` `RIGHT_HEEL_Z`                         | Right Ankle           |
+| **Left Foot**      | `LEFT_FOOT_INDEX_X` `LEFT_FOOT_INDEX_Y` `LEFT_FOOT_INDEX_Z`      | Left Heel             |
+| **Right Foot**     | `RIGHT_FOOT_INDEX_X` `RIGHT_FOOT_INDEX_Y` `RIGHT_FOOT_INDEX_Z`  | Right Foot            |
+| **Body**           | `BODY_X` `BODY_Y` `BODY_Z`                                              | Hip coordinates in the image |
 
 Exemple Left wrist where the elbow is the center.
 
